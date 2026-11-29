@@ -14,4 +14,4 @@ BreathSafe helps online motorcycle-taxi (*ojek online*) drivers monitor near-fac
 ## Quick Start (Local Run)
 1. Clone this repository:
    ```bash
-   git clone [https://github.com/](https://github.com/)ojann4318-afk/breathsafe.git
+   git clone [https://github.com/ojann4318-afk/breathsafe](https://github.com/ojann4318-afk/breathsafe)
